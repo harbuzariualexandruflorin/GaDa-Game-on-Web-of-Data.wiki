@@ -1,0 +1,1 @@
+**Welcome to the GaDa-Game-on-Web-of-Data wiki!**
